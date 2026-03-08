@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Archivos de sistema/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Resultados locales
+*.log

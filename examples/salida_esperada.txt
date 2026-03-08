@@ -1,0 +1,12 @@
+=== Market Signal Demo ===
+
+Data loaded: 50 rows
+Last close: 50600.00
+
+Indicators (last row):
+  SMA(14): 49900.00
+  EMA(14): 50350.00
+  RSI(14): 65.20
+
+Signal: ESPERAR
+Reason: RSI 65.2, price vs EMA
