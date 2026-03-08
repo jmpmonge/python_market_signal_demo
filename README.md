@@ -30,7 +30,6 @@ python_market_signal_demo/
 ## Requisitos
 
 - Python 3.9 o superior
-- Sin dependencias externas
 
 ## Instalacion y ejecucion
 
@@ -60,6 +59,4 @@ Motivo: RSI 100.0 y sin confirmacion clara
 
 ## Notas
 
-- No usa clases, solo funciones simples y modulares.
-- No requiere API externa, claves ni librerias de terceros.
 - El CSV es de ejemplo y puede sustituirse por otro con las mismas columnas.
